@@ -16,11 +16,11 @@ The Mock Group Provider either needs a file formatted as described at the tomcat
 
 Group Provider configuration example:
 
-
+![](https://raw.githubusercontent.com/OpenConext/OpenConext/master/documentation-images/manage-1.png)
 
 Filter conditions example:
 
-
+![](https://raw.githubusercontent.com/OpenConext/OpenConext/master/documentation-images/manage-2.png)
 
 It depends on the scenario that needs to be tested if and how the regular expressions are configured. The most simple setting is shown, where the External Group Provider kicks with each userId and not replacing any of the urns returned. This is also the setup used for the performance tests.
 
