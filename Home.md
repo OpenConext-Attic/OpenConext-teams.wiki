@@ -3,7 +3,7 @@
 * (a) Group: an External Group of people as provided by an External Group Provider (EGP)
 
 ## Enduser Documentation
-For an example of documentation for end users of this type of collaboration platform, please have a look at SURFnet's (SURF)Teams documentation over at https://wiki.surfnetlabs.nl/display/conextsupport/the%20Teams%20application
+For an example of documentation for end users of this type of collaboration platform, please have a look at SURFnet's (SURF)Teams documentation over at https://wiki.surfnet.nl/display/conextsupport/SURFconext+Teams
 
 ## Administrator Documentation
 ### Roles
